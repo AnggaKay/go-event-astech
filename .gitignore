@@ -1,0 +1,14 @@
+# Binaries
+/bin
+/dist
+*.exe
+
+# Environment Variables (SANGAT PENTING)
+.env
+
+# Vendor
+vendor/
+
+# IDE specific files
+.vscode/
+.idea/
